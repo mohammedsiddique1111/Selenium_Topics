@@ -1,0 +1,18 @@
+package seleniumdemo;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class Selenium_project1 {
+
+	public static void main(String[] args) {
+	
+		WebDriver wd = new ChromeDriver();//To Open ChromeBrowser
+		//WebDriver wd1 = new FirefoxDriver();
+		wd.get("https://www.selenium.dev/downloads/");// To Open Webpage
+		wd.manage().window().maximize();
+
+	}
+
+}

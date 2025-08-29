@@ -1,0 +1,37 @@
+package testngdemo;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Optional;
+import org.testng.annotations.Parameters;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterTest;
+
+public class ParameterExample {
+	WebDriver wd;
+  @Test
+  @Parameters({"us","pwd"})
+  public void loginDemo(String us,String pwd) {
+	  WebElement username = wd.findElement(By.id("idToken1"));
+	  username.sendKeys(us);
+	  WebElement password = wd.findElement(By.id("idToken2"));
+	  password.sendKeys(pwd);
+	  WebElement login = wd.findElement(By.id("loginButton_0"));
+	  login.click();
+  }
+  @BeforeTest
+  public void beforeTest() {
+	  wd = new ChromeDriver();
+	  wd.get("https://accounts.saucelabs.com/am/XUI/#login/");
+	  wd.manage().window().maximize();
+  }
+
+  @AfterTest
+  public void afterTest() {
+	  wd.close();
+  }
+
+}

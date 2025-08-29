@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testngdemo.NewTest"/>
+            <class name="testngdemo.ParameterExample"/>
+            <parameter name= "us" value="asdfg"/>
+            <parameter name= "pwd" value="1345"/>
+            
+           
+            
+           
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

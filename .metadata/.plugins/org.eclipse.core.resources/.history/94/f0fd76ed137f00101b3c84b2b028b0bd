@@ -1,0 +1,33 @@
+package testngdemo;
+
+import org.testng.annotations.Test;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.DataProvider;
+
+public class DataProviderDemo {
+  @Test(dataProvider = "dp")
+  public void f(String n,g s) {
+	  
+	  WebDriver wd = new ChromeDriver();
+	  wd.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+	  wd.manage().window().maximize();
+	  WebElement username = wd.findElement(By.name("username"));
+	//username.sendKeys("Admin");
+	  WebElement password = wd.findElement(By.name("password"));
+	//password.sendKeys("admin123");
+	  WebElement loginbutton = wd.findElement(By.xpath("//button[@type='submit']"));
+	 //oginbutton.click();
+	  
+  }
+
+  @DataProvider
+  public Object[][] dp() {
+    return new Object[][] {
+      new Object[] { 1, "a" },
+      new Object[] { 2, "b" },
+    };
+  }
+}

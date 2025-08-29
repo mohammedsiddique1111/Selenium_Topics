@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+     
+            <class name="testngdemo.CrossBrowserTesting"/>
+             <parameter name= "browser" value="firefox"/>
+            <parameter name= "un" value="Admin"/>
+             <parameter name= "pwd" value="admin123"/>
+            
+           
+             
+               
+              
+            
+           
+            
+           
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

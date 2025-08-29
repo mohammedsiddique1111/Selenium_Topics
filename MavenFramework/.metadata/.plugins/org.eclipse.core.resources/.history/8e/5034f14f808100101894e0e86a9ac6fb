@@ -1,0 +1,23 @@
+package Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.devtools.v136.page.Page;
+
+import Pages.LoginClass;
+
+public class RunLoginClass {
+	   static WebDriver wd = null;
+		public static void orangeHRM() throws Exception {
+			wd = new ChromeDriver();
+			wd.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+			LoginClass l = new LoginClass(wd);
+			Thread.sleep(3000);
+			l.enterUN("admin");
+			l.enterPW("admin123");
+		}
+	 
+		public static void main(String[] args) throws Exception {
+			orangeHRM();
+		}
+
+}

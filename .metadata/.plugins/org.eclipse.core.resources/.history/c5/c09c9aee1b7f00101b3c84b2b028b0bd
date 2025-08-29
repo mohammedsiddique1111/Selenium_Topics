@@ -1,0 +1,42 @@
+package testngdemo;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.annotations.AfterTest;
+
+public class CrossBrowserTesting {
+	WebDriver wd;
+  @Test
+  @Parameters({"browser"})
+  public void inputs(String browser) throws Exception {
+	  if (browser.equalsIgnoreCase("chrome")){
+		  wd = new ChromeDriver();
+		  wd.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+
+	  }else if(browser.equalsIgnoreCase("edge")) {
+		  wd = new EdgeDriver();
+		  wd.get("https://www.google.com");
+	  }
+	  else if(browser.equalsIgnoreCase("firefox")) {
+		  wd = new FirefoxDriver();
+		  wd.get("https://www.gmail.com");
+	  }
+	  else {
+		  throw new Exception("Invalid Browser");
+	  }
+	  
+  }
+  @BeforeTest
+  public void beforeTest() {
+  }
+
+  @AfterTest
+  public void afterTest() {
+  }
+
+}

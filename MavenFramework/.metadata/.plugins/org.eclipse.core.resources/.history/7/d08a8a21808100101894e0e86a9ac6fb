@@ -1,0 +1,25 @@
+package Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.devtools.v136.page.Page;
+
+import Pages.LoginClass;
+
+public class RunLoginClass {
+	
+		static WebDriver driver = null;
+		public static void orangeHRM() {
+			driver = new ChromeDriver();
+			driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+			LoginClass l = new LoginClass(driver);
+			l.enterUN("admin");
+			l.enterPW("admin123");
+		}	
+
+	public static void main(String[] args) {
+		orangeHRM();
+		// TODO Auto-generated method stub
+
+	}
+
+}

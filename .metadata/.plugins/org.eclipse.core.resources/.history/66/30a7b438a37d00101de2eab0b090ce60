@@ -1,0 +1,17 @@
+package seleniumdemo;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class TabHandlingTask {
+    
+	public static void main(String args[]) {
+		WebDriver wd = new FirefoxDriver();
+		 String ft = wd.getWindowHandle();
+		 String st = wd.getWindowHandle();
+		 String tt = wd.getWindowHandle();
+
+
+		 
+	}
+}

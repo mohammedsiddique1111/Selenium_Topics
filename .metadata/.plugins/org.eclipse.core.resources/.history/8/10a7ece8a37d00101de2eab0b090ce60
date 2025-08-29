@@ -1,0 +1,28 @@
+package seleniumdemo;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WindowType;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class TabHandlingTask {
+
+	
+	public static void main(String args[]) {
+		 WebDriver wd = new FirefoxDriver();
+		 String fw = wd.getWindowHandle();
+		 wd.get("https://www.selenium.dev/downloads/");
+		 wd.switchTo().newWindow(WindowType.TAB);
+		 String sw = wd.getWindowHandle();
+		 wd.get("https://www.google.com");
+		 wd.switchTo().newWindow(WindowType.TAB);
+
+		 wd.switchTo().window(fw);
+		 String tw = wd.getWindowHandle();
+		 wd.get("https://www.changepond.com");
+		 wd.switchTo().newWindow(WindowType.TAB);
+
+		 wd.switchTo().window(fw);
+		 
+
+	}
+}

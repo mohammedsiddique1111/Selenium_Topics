@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+     
+            <class name="testngdemo.TaskParameterized"/>
+            <parameter name= "fname" value="mohammed"/>
+            <parameter name= "sname" value="siddique"/>
+             <parameter name= "address" value="chennai"/>
+              <parameter name= "email" value="siddique@gmail.com"/>
+               <parameter name= "phone" value="1234567890"/>
+               <parameter name= "gender" value="Male"/>
+               
+              
+            
+           
+            
+           
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

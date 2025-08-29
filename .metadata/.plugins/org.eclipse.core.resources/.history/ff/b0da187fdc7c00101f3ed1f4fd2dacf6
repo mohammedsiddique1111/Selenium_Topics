@@ -1,0 +1,34 @@
+package seleniumdemo;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class DemoRegistration {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver d = new ChromeDriver();
+		d.get("https://demo.automationtesting.in/Register.html");
+		d.findElement(By.xpath("//input[@placeholder='First Name']")).sendKeys("Mohammed");
+		d.findElement(By.xpath("//input[@placeholder='Last Name']")).sendKeys("Siddique");
+		d.findElement(By.xpath("//textarea[@ng-model='Adress']")).sendKeys("20A 1street Teachers Colony Khaderpet");
+		d.findElement(By.xpath("//input[@ng-model='EmailAdress']")).sendKeys("Siddique@gmail.com");
+		d.findElement(By.xpath("//input[@ng-model='Phone']")).sendKeys("7894561230");
+		d.findElement(By.xpath("//input[@value='Male']")).click();
+		d.findElement(By.id("checkbox1")).click();
+		Select s = new Select(d.findElement(By.id("Skills")));
+		s.selectByVisibleText("SQL");
+		//d.findElement(By.id("msdd")).sendKeys("English");
+
+
+
+
+		
+
+		
+
+	}
+
+}
